@@ -14,7 +14,8 @@ Your GitHub email address along with the **GetDeals API** token together make up
 
 ### Step 3. Edit Required Files
 
-GitHub provides an online file editor to manage files in your repository. Open `index.html` for editing in GitHub's online file editor.\
+GitHub provides an online file editor to manage files in your repository. Open `index.html` for editing in GitHub's online file editor.
+
 Need help? https://help.github.com/articles/editing-files-in-your-repository/
 
 Scroll down to the end of the file to find this:
