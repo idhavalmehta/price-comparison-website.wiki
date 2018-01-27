@@ -1,0 +1,1 @@
+List of allowed values for all the different parameters of the **GetDeals API**.
