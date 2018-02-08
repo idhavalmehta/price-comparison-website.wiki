@@ -4,11 +4,11 @@ Almost all e-commerce stores have affiliate programs. These are directly run by 
 
 > **GetDeals** currently only supports affiliate programs run by the e-commerce stores themselves.
 
-The working of all affiliate programs is similar: you become an affiliate of the e-commerce store, send customers to the e-commerce store via your affiliate link and get paid for every purchase they make from the e-commerce store.
+The working of all affiliate programs is similar: you become an affiliate of the e-commerce store, send customers to the e-commerce store via your affiliate link and get paid a commission for every purchase they make from the e-commerce store.
 
 Visit https://getdeals.co.in/developers to see the list of all supported affiliate programs and links to their sign up page. Sign up for the affiliate programs you are interested in to get your affiliate ID. Enter your affiliate ID in the corresponding input field and click `Update`. That's it.
 
-The next time your users visit any of the links returned by the **GetDeals API**, they will automatically be redirected to the e-commerce store via your affiliate link which will contain your affiliate ID. This is how you get to keep 100% of the commissions earned. 
+The next time your users visit any of the links returned by the **GetDeals API**, they will automatically be redirected to the e-commerce store via your affiliate link which will contain your affiliate ID. Because it is your affiliate ID, you get to keep 100% of the commissions earned. 
 
 > You do not have to manually add your affiliate IDs to any link returned by the **GetDeals API**.
 
