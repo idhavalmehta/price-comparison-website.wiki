@@ -31,8 +31,8 @@ You can access the **GetDeals API** by sending your API credentials as headers a
 **Parameters**
 
 * `q`: A product name to get prices for (**required**: true, **allowed values**: a URL-encoded string)
-* `category`: The category you want to limit your search to (**required**: true, **allowed values**: [here](https://github.com/getdeals/website/wiki/GetDeals-API:-Allowed-Values#Category))
-* `sort`: How to sort the results (**required**: false, **allowed values**: [here](https://github.com/getdeals/website/wiki/GetDeals-API:-Allowed-Values#Sort))
+* `category`: The category you want to limit your search to (**required**: true, **allowed values**: [here](https://github.com/getdeals/website/wiki/GetDeals-API:-Allowed-Values#category))
+* `sort`: How to sort the results (**required**: false, **allowed values**: [here](https://github.com/getdeals/website/wiki/GetDeals-API:-Allowed-Values#sort))
 * `page`: Search results page number (**required**: false, **allowed values**: any integer >= 1)
 
 ### Example Request
