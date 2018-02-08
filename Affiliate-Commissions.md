@@ -10,7 +10,7 @@ Visit https://getdeals.co.in/developers to see the list of all supported affilia
 
 The next time your users visit any of the links returned by the **GetDeals API**, they will automatically be redirected to the e-commerce store via your affiliate link which will contain your affiliate ID. This is how you get to keep 100% of the commissions earned. 
 
-> You do not have to manually add your affiliate IDs to any link returned by the **GetDeals API**. Pretty cool, isn't it?
+> You do not have to manually add your affiliate IDs to any link returned by the **GetDeals API**.
 
 By deciding to participate in any of the e-commerce store's affiliate programs, you agree to the e-commerce store's terms, conditions and policies. For any questions or problems related to the e-commerce store's affiliate program, contact the e-commerce store directly.
 
