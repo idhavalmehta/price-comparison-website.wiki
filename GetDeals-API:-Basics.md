@@ -75,7 +75,7 @@ The **GetDeals API** returns a JSON array of objects if successful. The objects 
 
 **Metadata**
 
-* `meta.rank`: How relevant the result is
+* `meta.relevance`: How relevant the result is (mininmum: 0)
 
 **Actual Data**
 
